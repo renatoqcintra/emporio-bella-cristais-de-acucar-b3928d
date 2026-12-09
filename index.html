@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Empório Bella - Cristais de Açúcar</title>
+<meta name="description" content="Empório Bella - Cristais de Açúcar — Padaria — em Jardim Nossa Senhora de Fátima, Birigui">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20fill%3D%22%23f8efdf%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2256%25%22%20text-anchor%3D%22middle%22%20font-family%3D%22serif%22%20font-size%3D%2234%22%20fill%3D%22%232b211b%22%3EEB%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap">
+<style>
+:root{ --bg:#f8efdf; --fg:#2b211b; --muted:#6e5d52; --line:#e2d4ba; --coffee:#3a2418; --butter:#d99e3e; --display:'Young Serif', Georgia, serif; --body:'DM Sans', system-ui, sans-serif; }
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);line-height:1.55}
+.wrap{max-width:1180px;margin:0 auto;padding:0 40px}
+header{padding:32px 0;display:flex;justify-content:space-between;align-items:center}
+header .brand{font-family:var(--display);font-size:1.7rem;color:var(--coffee)}
+nav a{color:var(--fg);text-decoration:none;margin-left:18px;font-weight:500;font-size:.95rem}
+.hero{padding:64px 0;text-align:center}
+.eyebrow{display:inline-block;color:var(--butter);font-family:var(--display);font-style:italic;margin-bottom:14px;font-size:1.1rem}
+h1{font-family:var(--display);font-size:clamp(2.4rem,5.5vw,4.2rem);line-height:1.05;margin:0 0 22px;color:var(--coffee);font-weight:400}
+.name-long{font-size:clamp(2rem,4.5vw,3.2rem)}
+.intro{font-size:1.15rem;color:var(--muted);max-width:54ch;margin:0 auto 26px}
+.btn{display:inline-block;padding:14px 28px;background:var(--coffee);color:#fff;border-radius:999px;text-decoration:none;font-weight:600;border:none;cursor:pointer;font-size:1rem}
+.btn.outline{background:transparent;border:1px solid var(--coffee);color:var(--coffee)}
+.hero-photo,.hero-fallback{margin:32px auto 0;width:340px;height:340px;border-radius:50%;background:var(--butter);overflow:hidden;border:8px solid #fff;box-shadow:0 18px 50px -20px rgba(0,0,0,.3)}
+.hero-fallback{display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:5rem;color:#fff}
+.hero-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.proof{margin-top:24px;color:var(--muted);font-family:var(--display);font-style:italic}
+.proof strong{color:var(--coffee);font-weight:700}
+section{padding:80px 0;border-top:1px solid var(--line)}
+section h2{font-family:var(--display);font-size:2.4rem;margin:0 0 28px;text-align:center;font-weight:400}
+.services{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.services li{padding:28px;background:#fff;border-radius:14px;text-align:center}
+.services li strong{display:block;font-family:var(--display);font-size:1.3rem;margin-bottom:6px}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;text-align:center}
+.steps li{padding:24px}
+.steps li .num{display:inline-block;background:var(--butter);color:#fff;width:36px;height:36px;border-radius:50%;text-align:center;line-height:36px;font-weight:700;margin-bottom:8px}
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.review{padding:24px;background:#fff;border-radius:14px;text-align:center}
+.review-head{display:flex;gap:12px;align-items:center;margin-bottom:10px;justify-content:center}
+.avatar{width:42px;height:42px;border-radius:50%;background:var(--coffee);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}
+.review-head strong{display:block}
+.review-head .when,.review-head .rating{display:block;color:var(--muted);font-size:.85rem}
+.review blockquote{margin:0;white-space:pre-line}
+.hours{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden}
+.hours tr{border-bottom:1px solid var(--line)}
+.hours th,.hours td{text-align:left;padding:14px 16px;font-weight:400;text-align:center}
+.hours th{font-weight:600}
+.hours tr.is-today th{color:var(--coffee);font-weight:700}
+.hours tr.is-closed{color:var(--muted)}
+.chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.chips li{padding:6px 14px;background:#fff;border:1px solid var(--line);border-radius:999px;font-size:.9rem}
+.faq-item{padding:18px 0;border-bottom:1px solid var(--line);text-align:center}
+.faq-item summary{cursor:pointer;font-family:var(--display);font-size:1.15rem}
+.faq-item p{margin:12px 0 0;color:var(--muted)}
+.cta{padding:96px 0;text-align:center;background:var(--coffee);color:#fff;border-top:none}
+.cta h2{font-family:var(--display);color:#fff;font-weight:400}
+.cta .btn{background:var(--butter);color:var(--coffee)}
+footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;text-align:center}
+</style>
+
+<style id="gm-extra-style">
+:root {
+  --g-bg: #f8efdf;
+  --g-ink: #2b211b;
+  --g-muted: color-mix(in srgb, #2b211b 50%, #f8efdf);
+  --g-line: color-mix(in srgb, #2b211b 12%, #f8efdf);
+  --g-card: color-mix(in srgb, #f8efdf 70%, #2b211b 4%);
+  --sans: 'Young Serif', 'DM Sans', system-ui, sans-serif;
+  --serif: 'Young Serif', Georgia, serif;
+}
+.gmx { font-family: var(--sans); width: min(1180px, calc(100% - 80px)); margin: 64px auto; }
+img { max-width: 100%; }
+.hero > * { min-width: 0; }
+@media (max-width: 860px) { .gmx { width: calc(100% - 48px); } }
+@media (max-width: 600px) { .gmx { width: calc(100% - 32px); } }
+.gmx h2 { font-family: var(--serif); font-size: 2rem; margin: 0 0 8px; color: var(--g-ink); }
+.gmx .kicker { text-transform: uppercase; letter-spacing: .12em; font-size: 12px; color: var(--g-muted); margin-bottom: 6px; }
+.gmx .lead { color: var(--g-muted); margin: 0 0 24px; max-width: 64ch; }
+.gmx-gallery .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+@media (max-width: 600px) { .gmx-gallery .grid { grid-template-columns: 1fr; } }
+.gmx-shot { margin: 0; background: var(--g-card); border: 1px solid var(--g-line); border-radius: 14px; overflow: hidden; }
+.gmx-shot:first-child { grid-column: span 2; }
+@media (max-width: 600px) { .gmx-shot:first-child { grid-column: auto; } }
+.gmx-shot img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
+.gmx-shot:hover img { transform: scale(1.035); }
+.gmx-shot figcaption { padding: 8px 12px; font-size: 13px; color: var(--g-muted); }
+.gmx-data .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+@media (max-width: 760px) { .gmx-data .cards { grid-template-columns: 1fr; } }
+.gmx-card { padding: 16px; border: 1px solid var(--g-line); border-radius: 14px; background: var(--g-card); min-width: 0; overflow-wrap: anywhere; }
+.gmx-card-wide { grid-column: span 2; }
+@media (max-width: 760px) { .gmx-card-wide { grid-column: auto; } }
+.gmx-card h3 { font-family: var(--serif); margin: 0 0 10px; font-size: 1.1rem; }
+.gmx-card p, .gmx-card li { font-size: 14px; color: var(--g-ink); }
+.gmx-card ul { padding-left: 18px; margin: 6px 0; }
+.gmx-rating { display: flex; align-items: baseline; gap: 8px; font-family: var(--serif); }
+.gmx-rating .num { font-size: 2.4rem; font-weight: 700; }
+.gmx-rating .stars { color: var(--g-muted); }
+.gmx-bars { display: grid; grid-template-columns: 60px 1fr 40px; align-items: center; gap: 8px; margin-top: 6px; font-size: 13px; }
+.gmx-bars .bar { height: 8px; background: var(--g-line); border-radius: 4px; overflow: hidden; }
+.gmx-bars .bar > i { display: block; height: 100%; background: var(--g-ink); }
+.gmx-chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; list-style: none; }
+.gmx-chips li { padding: 4px 10px; border: 1px solid var(--g-line); border-radius: 999px; font-size: 12px; }
+.gmx-attrib { margin-top: 18px; font-size: 12px; color: var(--g-muted); }
+.gmx-more { margin-top: 18px; border: 1px solid var(--g-line); border-radius: 14px; padding: 14px 18px; background: var(--g-card); }
+.gmx-more summary { cursor: pointer; color: var(--g-ink); font-size: 14px; }
+.gmx-more .grid { margin-top: 14px; }
+details.gmx-technical { font-size: 12px; color: var(--g-muted); }
+details.gmx-technical summary { cursor: pointer; padding: 8px 0; }
+.gmx-btns a { display: inline-block; margin-right: 8px; margin-top: 6px; padding: 6px 10px; border: 1px solid var(--g-line); border-radius: 999px; text-decoration: none; color: var(--g-ink); font-size: 12px; }
+@media (max-width: 640px) {
+  header { flex-wrap: wrap; align-items: flex-start; gap: 8px 16px; }
+  header nav { width: 100%; display: flex; flex-wrap: wrap; gap: 6px 16px; }
+  header nav a { margin-left: 0; }
+}
+</style></head>
+<body>
+<div class="wrap">
+<header><div class="brand">Empório Bella - Cristais de Açúcar</div><nav><a href="#sobre">Sobre</a><a href="#dacasa">Da casa</a><a href="#avaliacoes">Avaliacoes</a><a href="#faq">FAQ</a></nav></header>
+
+<section class="hero">
+  <span class="eyebrow">Cafe, padaria e doceria · Jardim Nossa Senhora de Fátima, Birigui</span>
+  <h1 class="long">Empório Bella - Cristais de Açúcar: o cafe que abre o dia</h1>
+  <p class="intro">Em Jardim Nossa Senhora de Fátima, Birigui, pao fresco, cafe forte e mesa com calma.</p>
+  <a href="#contato" class="btn">Ver cardapio</a>
+  <p class="proof">Atendimento em Jardim Nossa Senhora de Fátima, Birigui</p>
+  <img class="hero-photo" src="assets/foto-1.jpg" alt="Foto de Flavio Duarte no Google Maps" loading="eager" decoding="async">
+</section>
+
+<section id="sobre"><h2>Sobre</h2><p class="intro">Em Jardim Nossa Senhora de Fátima, Birigui, pao fresco, cafe forte e mesa com calma.</p></section>
+
+<section id="dacasa"><h2>Da casa</h2><ul class="services"><li><strong>Cafe da manha</strong><span>Pao, bolo, ovo, fruta, cafe e cha.</span></li><li><strong>Almoco</strong><span>Prato feito e opcoes.</span></li><li><strong>Confeitaria</strong><span>Bolos, doces e encomendas.</span></li></ul></section>
+
+<section id="passos"><h2>Como funciona</h2><ol class="steps"><li><span class="num">1</span><div class="step-body"><strong>Chegada</strong><div>Mesa a sua escolha.</div></div></li><li><span class="num">2</span><div class="step-body"><strong>Pedido</strong><div>No balcao ou na mesa.</div></div></li><li><span class="num">3</span><div class="step-body"><strong>Sair</strong><div>Cafe na mão, sem pressa.</div></div></li></ol></section>
+
+<section id="avaliacoes"><h2>O que dizem os clientes</h2><div class="reviews"><figure class="review">
+      <div class="review-head"><span class="avatar">PN</span><div><strong>Patricia Neves</strong><span class="when">7 meses atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Simplesmente amo a Emporio Bella! O atendimento é maravilhoso, faz toda a diferença.<br>A Marlene é uma pessoa incrível, super simpática — já até viramos amigas! A equipe toda é muito prestativa e atenciosa, sempre te recebem com carinho.<br>O ambiente é aconchegante, perfeito pra dar aquela pausa gostosa no dia. E os produtos da padaria são top! Destaque especial para o capuccino de amarula, que é simplesmente maravilhoso ☕💛<br>Super recomendo! Um lugar que conquista pelo atendimento e pela qualidade.</blockquote>
+    </figure><figure class="review">
+      <div class="review-head"><span class="avatar">BM</span><div><strong>Bruno Martinho</strong><span class="when">5 meses atrás</span><span class="rating" aria-label="1 estrelas">★☆☆☆☆</span></div></div>
+      <blockquote>Comprei um pacote de pão com calabresa ontem (02/07/26). Validade era até hoje (03/07). Meu filho pequeno comeu apenas 1, passou mal na escola hoje pela manhã e vomitou e está o dia todo ruim amoado.<br>Hoje fomos olhar e o pão está mofado! Dentro da validade e mofado. Ou foi trocada a etiqueta pra enganar o cliente, ou os ingredientes usados que estavam vencidos. Não sei qual das alternativas é pior!<br>Resumo, estamos preocupados agora com medo de uma intoxicação alimentar e nunca mais compraremos nada na padaria! E ainda iremos contar isso pra todos afim de alerta pois com a saúde não se brinca. Um absurdo!</blockquote>
+    </figure><figure class="review">
+      <div class="review-head"><span class="avatar">GN</span><div><strong>Gabriela Nunes</strong><span class="when">8 meses atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Fui em um evento que o buffet era do emporio bella de birigui! Precisei vir aqui apenas falar, QUE COMIDA DELICIOSA, QUE EQUIPE INCRÍVEL, tudo impecável!</blockquote>
+    </figure><figure class="review">
+      <div class="review-head"><span class="avatar">FD</span><div><strong>Flavio Duarte</strong><span class="when">um ano atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Nossa fui muito bem atendido .. pessoal  muito legal</blockquote>
+    </figure><figure class="review">
+      <div class="review-head"><span class="avatar">KF</span><div><strong>Karina Figueiredo</strong><span class="when">2 anos atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Excelente atendimento e produtos de qualidade e saborosos. Com certeza voltarei mais vezes quando estiver na cidade de Birigui.</blockquote>
+    </figure></div></section>
+
+<section id="horarios"><h2>Horarios</h2><table class="hours">
+    <tbody><tr class=" "><th>Segunda</th><td>06:00–20:00</td></tr><tr class=" is-closed"><th>Terca</th><td>Fechado</td></tr><tr class="is-today "><th>Quarta <em>hoje</em></th><td>06:00–20:00</td></tr><tr class=" "><th>Quinta</th><td>06:00–20:00</td></tr><tr class=" "><th>Sexta</th><td>06:00–20:00</td></tr><tr class=" is-closed"><th>Sabado</th><td>Fechado</td></tr><tr class=" "><th>Domingo</th><td>06:00–12:00</td></tr></tbody>
+  </table></section>
+
+<section id="comodidades"><h2>Comodidades</h2><ul class="chips"><li>Banheiro com acessibilidade para pessoas em cadeira de rodas</li><li>Entrada com acessibilidade para pessoas em cadeira de rodas</li><li>Estacionamento com acessibilidade para pessoas em cadeira de rodas</li></ul></section>
+
+<section id="faq"><h2>Perguntas frequentes</h2><details class="faq-item"><summary>Abre no domingo?</summary><p>Consulte horarios atualizados.</p></details><details class="faq-item"><summary>Faz encomenda?</summary><p>Sim, com antecedencia.</p></details></section>
+
+<main></main>
+
+    <section class="gmx gmx-gallery" id="fotos">
+      <div class="kicker">Google Maps · 12 fotos</div>
+      <h2>Fotos publicas do Empório Bella - Cristais de Açúcar no Google Maps</h2>
+      <p class="lead">Capa, fotos do perfil e fotos anexadas as avaliacoes, como estao no Google.</p>
+      <details class="gmx-more"><summary>Ver as 12 fotos publicas</summary><div class="grid">
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/grass-cs/AABkmLe_505q0hUpZzishsO9sxKRtc_y_igz2Ghc7l2F_wfPlFZanu-g7giR7zk8u2_qjd54zv3lhwgwboou_PEa52JQZi_JYMM_zXaN3PiLYA0RU6P0qtgIzG5iDgTCoWOgMe-H1VxIl7omgtM=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-1.jpg" alt="Empório Bella - Cristais de Açúcar — Foto de Flavio Duarte no Google Maps (destaque)" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de Flavio Duarte no Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/grass-cs/AABkmLcSt6zIadEfbcVf06AVr5TRD1rtE7PWkuHHMiMx_CJ21W20A5Lt0mQTFRUAn4To4c0TF2XfT6-xAWgHJ7Sg6z64Bh1bHyvw3g5j6wz0hmWP0I9moFNUzKG_M5gYnbA6Dex38tWepSKF5P8=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-2.jpg" alt="Empório Bella - Cristais de Açúcar — Foto de Gabriela Nunes no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de Gabriela Nunes no Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/grass-cs/AABkmLd8vvOo4u20jtY_m2gETIBfBeASJLpJccwEhO1f9OEFX1tuval-jbSLluEAaGsQMuwaFzZWTKjdhniTE1ML90NSaY1ApK6ywGQyju29yJEf3DixBksLGCco91ANuO1AS2Ms23fyK0lf8K3o=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-3.jpg" alt="Empório Bella - Cristais de Açúcar — Foto de Flavio Duarte no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de Flavio Duarte no Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/grass-cs/AABkmLcLKEIB0Hjj0kNiFULZtOWol8fXCbiF2A6xbPubQfIA6iE8hGlgawawgBj8qFBTPNRw2SdpovncXvaZPu8ugDkiM64ak_Kzh3s4H8FGDXrBRXTk5ygvXgbmoOBXIhDzmLgdmGNim9huZ4BS=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-4.jpg" alt="Empório Bella - Cristais de Açúcar — Foto de Gabriela Nunes no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de Gabriela Nunes no Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/grass-cs/AABkmLcQQ88zIPvwOJ6HBMEnUOBBj75PBxsPM93Uyp8hy5II8vZiqPw3iiKWHsGm0126KbrJ1wtPZWG7Mf83Swg5wu7RrzVrX66hpw98dPgzw64dKRLE_s2igPJpTV1KJBhjvM5ZGDJVoAXHBsU=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-5.jpg" alt="Empório Bella - Cristais de Açúcar — Foto de Flavio Duarte no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de Flavio Duarte no Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/grass-cs/AABkmLfEtuQTna_2KHPuKstc0Pvd9D2ssrnigNCusIoqI1Sc8U-k3-47u_KMIaepQA7gpWogLlECSkTYC1nEmMHMG_1e0fxEtG_MOX-zoyxxwc4bsMO_01OYt62KS6MboZCo8ld3zSdUSUT_Pk8=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-6.jpg" alt="Empório Bella - Cristais de Açúcar — Foto de Patricia Neves no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de Patricia Neves no Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/grass-cs/AABkmLeTUbEKwgrzCYFQTeYw0ugzg72vfl_xIiXMa6B3S6f91UTgWL8d-1VLpGgYNj3LJsugaBMCA05qgvfmTZlyU4bs0zsP8OLqE1eX606Qb2yyT2xE_Ecj8GyM0EMzl2qqihCUlwAN=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-7.jpg" alt="Empório Bella - Cristais de Açúcar — Foto de Karina Figueiredo no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de Karina Figueiredo no Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/grass-cs/AABkmLfj_Sj_yH47F81Irad8lSRu5Quwgu0VroHhrIMNE9ys5hjYQQ3Q0XLuzSXixn_JgSGoa9djhKKdgMcA7scSIaThWpGYBlme77OAJBGV9bdJX_wWbd5Ix6Ii9FM-w38N0bT7Y23SA3AhbJPv=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-8.jpg" alt="Empório Bella - Cristais de Açúcar — Foto de Patricia Neves no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de Patricia Neves no Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/grass-cs/AABkmLcqnXoZglWtq77RNNixB0acHmP5KQgvuy-vhtbjWk5GpTDE5ZyISbEMYz1I1H3NF6npiM_d7qaLJ1fIkwf1Lqy1qQleWUjq-9KoW20yVTS2ybw_GnzZetp8fvgttaVbpswUyFixrzX6YERb=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-9.jpg" alt="Empório Bella - Cristais de Açúcar — Foto de Patricia Neves no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de Patricia Neves no Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/grass-cs/AABkmLeOqVba4EG-eKXqX-RdKC57iT22_27s0wUd8v2zWbBJyr2ysOT8fijpPIOAtI1CmiwRAJu7Coj_ZSxMSflt0vIEVLRWOUOKJKkMHEx0aigC1iiVmxpJ1TVNvs0NYvsWWZHCywRL=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-10.jpg" alt="Empório Bella - Cristais de Açúcar — Foto de Karina Figueiredo no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de Karina Figueiredo no Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/grass-cs/AABkmLdNgikw-pr4jNX2MqZXq8IEBooSvxvg9fJoCYUHBSwUZ_2rYEqT1aKNpJ33ikYuOG6FrlB256l5lbR-2spP3FQcAUL01-13FBoEccbMzchI5s2vTkK_r10N1v6snSgXknVHZeZH6lXLFwY=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-11.png" alt="Empório Bella - Cristais de Açúcar — Foto de Bruno Martinho no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de Bruno Martinho no Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/grass-cs/AABkmLcS9RFsF7yMlsrvS39OE7IjB2daS0EYPdX-knGPDhEy9pVN7RAeT-hJF9jk9AyVdHjuhX0V7TLsQwU6XlUI8TFNrV-NpRnbJ9MZeatMWz7o2vWCuYxBJdstY-fgbiDR9HPTbKzrmU8dN2ys=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-12.png" alt="Empório Bella - Cristais de Açúcar — Foto de Bruno Martinho no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de Bruno Martinho no Google Maps</figcaption>
+          </figure></div></details>
+      <p class="gmx-attrib">Atribuicao: fotos publicas do Google Maps. Clique para abrir em tamanho maior.</p>
+    </section>
+    <section class="gmx gmx-data" id="ficha-google">
+      <div class="kicker">Ficha publica do Google Maps</div>
+      <h2>Informacoes verificadas no Google</h2>
+      <p class="lead">O que o Google mostra quando alguem pesquisa por este negocio. A ficha e parte do site.</p>
+      <div class="cards">
+      <div class="gmx-card gmx-card-wide">
+        <h3>Localizacao</h3>
+        <p>Av. Nove de Julho, 1828, Jardim Nossa Senhora de Fátima, Birigui - São Paulo, 16200-735</p>
+        <p><strong>Plus Code:</strong> PJ4W+84 Jardim Nossa Senhora de Fátima, Birigui - SP</p>
+        <p><strong>Coordenadas:</strong> -21.2941455, -50.35463</p>
+        <div class="gmx-btns">
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=-21.2941455,-50.35463" target="_blank" rel="noopener">Tracar rota</a>
+          <a href="https://www.google.com/maps/place/Emp%C3%B3rio+Bella+-+Cristais+de+A%C3%A7%C3%BAcar/@-21.29085,-50.34144,13z/data=!4m6!3m5!1s0x94966baff554a2bd:0xcfe0f640b62fdc40!8m2!3d-21.2941455!4d-50.35463!16s%2Fg%2F11fkvnzk74?hl=pt&amp;entry=ttu&amp;g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Abrir no Google Maps</a>
+          
+        </div>
+      </div>
+      <div class="gmx-card">
+        <h3>Contato</h3>
+        <p><strong>Telefone:</strong> <a href="tel:18997235410">(18) 99723-5410</a></p>
+        <p><strong>WhatsApp:</strong> <a href="https://wa.me/5518997235410" target="_blank" rel="noopener">(18) 99723-5410</a></p>
+        
+        
+      </div>
+      <div class="gmx-card">
+        <h3>Categorias no Google</h3>
+        <ul><li>Padaria</li></ul>
+      </div>
+      <div class="gmx-card gmx-card-wide">
+        <h3>Horarios da semana</h3>
+        <table style="width:100%;border-collapse:collapse">
+          <tbody><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Segunda</th><td style="padding:6px 8px;color:var(--g-ink)">06:00–20:00</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Terca</th><td style="padding:6px 8px;color:var(--g-muted)">Fechado</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Quarta (hoje)</th><td style="padding:6px 8px;color:var(--g-ink)">06:00–20:00</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Quinta</th><td style="padding:6px 8px;color:var(--g-ink)">06:00–20:00</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Sexta</th><td style="padding:6px 8px;color:var(--g-ink)">06:00–20:00</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Sabado</th><td style="padding:6px 8px;color:var(--g-muted)">Fechado</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Domingo</th><td style="padding:6px 8px;color:var(--g-ink)">06:00–12:00</td></tr></tbody>
+        </table>
+      </div>
+      <div class="gmx-card">
+        <h3>Comodidades e servicos</h3>
+        <ul class="gmx-chips"><li>Banheiro com acessibilidade para pessoas em cadeira de rodas</li><li>Entrada com acessibilidade para pessoas em cadeira de rodas</li><li>Estacionamento com acessibilidade para pessoas em cadeira de rodas</li></ul>
+      </div>
+    <div class="gmx-card gmx-card-wide">
+      <details class="gmx-technical">
+        <summary>Dados tecnicos do perfil</summary>
+        <p><strong>Place ID:</strong> ChIJvaJU9a9rlpQRQNwvtkD24M8<br><strong>CID:</strong> 14979243118429199424<br><strong>Data ID:</strong> 0x94966baff554a2bd:0xcfe0f640b62fdc40<br><strong>Fuso:</strong> America/Sao_Paulo<br><strong>Proprietario:</strong> Empório Bella - Cristais de Açúcar (proprietário)</p>
+      </details>
+    </div></div>
+      <p class="gmx-attrib">Fonte: perfil publico no Google Maps, consultado em 09/12/2026.</p>
+    </section><section class="cta" id="contato"><h2>Ver cardapio</h2><a href="https://wa.me/5518997235410" class="btn">Ver cardapio</a></section>
+<footer><div>© 2026 Empório Bella - Cristais de Açúcar — Jardim Nossa Senhora de Fátima, Birigui</div><div><a href="https://www.google.com/maps/place/Emp%C3%B3rio+Bella+-+Cristais+de+A%C3%A7%C3%BAcar/@-21.29085,-50.34144,13z/data=!4m6!3m5!1s0x94966baff554a2bd:0xcfe0f640b62fdc40!8m2!3d-21.2941455!4d-50.35463!16s%2Fg%2F11fkvnzk74?hl=pt&amp;entry=ttu&amp;g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D" style="color:inherit">Ver no Google Maps</a></div></footer>
+</div>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Empório Bella - Cristais de Açúcar","telephone":"(18) 99723-5410","address":{"@type":"PostalAddress","streetAddress":"Av. Nove de Julho, 1828","addressLocality":"Birigui","addressRegion":"São Paulo","postalCode":"16200-735","addressCountry":"BR"},"image":["assets/foto-1.jpg","assets/foto-2.jpg","assets/foto-3.jpg","assets/foto-4.jpg","assets/foto-5.jpg","assets/foto-6.jpg","assets/foto-7.jpg","assets/foto-8.jpg","assets/foto-9.jpg","assets/foto-10.jpg","assets/foto-11.png","assets/foto-12.png"],"geo":{"@type":"GeoCoordinates","latitude":-21.2941455,"longitude":-50.35463},"sameAs":["https://www.google.com/maps/place/Emp%C3%B3rio+Bella+-+Cristais+de+A%C3%A7%C3%BAcar/@-21.29085,-50.34144,13z/data=!4m6!3m5!1s0x94966baff554a2bd:0xcfe0f640b62fdc40!8m2!3d-21.2941455!4d-50.35463!16s%2Fg%2F11fkvnzk74?hl=pt&entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D"],"hasMap":"https://www.google.com/maps/place/Emp%C3%B3rio+Bella+-+Cristais+de+A%C3%A7%C3%BAcar/@-21.29085,-50.34144,13z/data=!4m6!3m5!1s0x94966baff554a2bd:0xcfe0f640b62fdc40!8m2!3d-21.2941455!4d-50.35463!16s%2Fg%2F11fkvnzk74?hl=pt&entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D","identifier":"ChIJvaJU9a9rlpQRQNwvtkD24M8 / 14979243118429199424 / 0x94966baff554a2bd:0xcfe0f640b62fdc40","knowsAbout":["Padaria"],"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Acessibilidade: Banheiro com acessibilidade para pessoas em cadeira de rodas","value":true},{"@type":"LocationFeatureSpecification","name":"Acessibilidade: Entrada com acessibilidade para pessoas em cadeira de rodas","value":true},{"@type":"LocationFeatureSpecification","name":"Acessibilidade: Estacionamento com acessibilidade para pessoas em cadeira de rodas","value":true}],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":"Monday","opens":"06:00","closes":"20:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Wednesday","opens":"06:00","closes":"20:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Thursday","opens":"06:00","closes":"20:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"06:00","closes":"20:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"06:00","closes":"12:00"}],"review":[{"@type":"Review","author":{"@type":"Person","name":"Patricia Neves"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Simplesmente amo a Emporio Bella! O atendimento é maravilhoso, faz toda a diferença.\nA Marlene é uma pessoa incrível, super simpática — já até viramos amigas! A equipe toda é muito prestativa e atenciosa, sempre te recebem com carinho.\nO ambiente é aconchegante, perfeito pra dar aquela pausa gostosa no dia. E os produtos da padaria são top! Destaque especial para o capuccino de amarula, que é simplesmente maravilhoso ☕💛\nSuper recomendo! Um lugar que conquista pelo atendimento e pela qualidade.","datePublished":"2026-04-14T12:59:25.24829Z"},{"@type":"Review","author":{"@type":"Person","name":"Bruno Martinho"},"reviewRating":{"@type":"Rating","ratingValue":1},"reviewBody":"Comprei um pacote de pão com calabresa ontem (02/07/26). Validade era até hoje (03/07). Meu filho pequeno comeu apenas 1, passou mal na escola hoje pela manhã e vomitou e está o dia todo ruim amoado.\nHoje fomos olhar e o pão está mofado! Dentro da validade e mofado. Ou foi trocada a etiqueta pra enganar o cliente, ou os ingredientes usados que estavam vencidos. Não sei qual das alternativas é pior!\nResumo, estamos preocupados agora com medo de uma intoxicação alimentar e nunca mais compraremos nada na padaria! E ainda iremos contar isso pra todos afim de alerta pois com a saúde não se brinca. Um absurdo!","datePublished":"2026-07-03T18:47:29.49085Z"},{"@type":"Review","author":{"@type":"Person","name":"Gabriela Nunes"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Fui em um evento que o buffet era do emporio bella de birigui! Precisei vir aqui apenas falar, QUE COMIDA DELICIOSA, QUE EQUIPE INCRÍVEL, tudo impecável!","datePublished":"2026-03-10T18:19:47.896926Z"},{"@type":"Review","author":{"@type":"Person","name":"Flavio Duarte"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Nossa fui muito bem atendido .. pessoal  muito legal","datePublished":"2025-11-19T18:00:51.461834Z"},{"@type":"Review","author":{"@type":"Person","name":"Karina Figueiredo"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Excelente atendimento e produtos de qualidade e saborosos. Com certeza voltarei mais vezes quando estiver na cidade de Birigui.","datePublished":"2024-03-21T21:04:01.318396Z"}]}</script>
+</body>
+</html>
